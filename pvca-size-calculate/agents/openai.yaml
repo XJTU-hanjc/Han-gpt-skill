@@ -1,0 +1,4 @@
+interface:
+  display_name: "PVCA_size_Calculate"
+  short_description: "由膜的基准长宽自动计算PVC驱动器膜、阳极、阴极及中心孔尺寸表"
+  default_prompt: "使用 $pvca-size-calculate，按膜基准尺寸 172 × 48 mm 列出膜、阳极和阴极的外形与中心孔尺寸。"

@@ -18,7 +18,7 @@ Default allowed work:
 
 Persistent permission pattern:
 - For the user's outside-sandbox Python, request a narrow persistent rule only for this fixed script when needed:
-  `py C:\Users\Jiach\.codex\skills\research-image-vision\scripts\image_probe.py ...`
+  `py C:\Users\Jiach\.agents\skills\research-image-vision\scripts\image_probe.py ...`
 - Do not request or imply broad persistent permission for arbitrary `python` or `py` commands.
 - This rule is only for read-only image inspection and sandbox-local derived outputs.
 
@@ -42,7 +42,7 @@ Ask before:
 Use the script from the installed skill directory or the staged copy:
 
 ```powershell
-py C:\Users\Jiach\.codex\skills\research-image-vision\scripts\image_probe.py all path\to\image.png --ocr
+py C:\Users\Jiach\.agents\skills\research-image-vision\scripts\image_probe.py all path\to\image.png --ocr
 ```
 
 Commands:
