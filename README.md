@@ -1,5 +1,11 @@
 # Han-gpt-skill
-The chatgpt skill for multiple pc to synchronization
+用于在多台电脑间同步 Codex 个人技能。将所需的技能目录连同其中的 `SKILL.md`、脚本和参考文件一起复制到 `~/.codex/skills/`。
+
+| 技能 | 用途 | 上游项目 |
+|---|---|---|
+| [agent-reach](agent-reach/) | 只读检索跨平台内容。另需安装 Agent Reach 工具并在各设备上配置登录。 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) |
+| [grilling](grilling/) | 分轮追问，梳理计划中的关键决策和依赖关系。 | [Matt Pocock Skills](https://github.com/mattpocock/skills) |
+| [ponytail](matlab-python-coding-debugging/ponytail/) | 面向 MATLAB 和 Python 科研代码的精简实现与调试。复制链接指向的 `ponytail/` 子目录即可。 | [Ponytail](https://github.com/DietrichGebert/ponytail) |
 
 ## 实验项目文件管理
 
@@ -9,17 +15,17 @@ The chatgpt skill for multiple pc to synchronization
 
 ## 科研绘图：lab-plot-style
 
-[`lab-plot-style`](lab-plot-style/) 用于绘制或统一实验曲线的版式，适合时域波形、幅频谱、点线图和多组对比图。坐标范围随数据调整，默认使用白底黑框、向内刻度，默认导出 600 dpi PNG，按需导出矢量 PDF。
+[`lab-plot-style`](lab-plot-style/) 支持实验曲线、论文组图、机理示意图和控制框图。新版包含 Python 和 MATLAB 绘图脚本，按成品尺寸设置文字与线宽。
 
 ![科研绘图四面板示例：时域波形、频率响应、实验与模型、带误差棒的多组对比](docs/images/lab-plot-style-preview.svg)
 
-*四面板均使用合成示例数据，仅展示绘图样式；不代表真实实验结果。*
+*四面板均使用合成示例数据，展示旧版曲线样式。新版配色与字号见[数据图指南](lab-plot-style/references/data-plot.md)。*
 
 在另一台电脑上，将整个 `lab-plot-style/` 目录复制到个人 skills 目录（默认 `~/.codex/skills/`）。安装后，可以这样调用：
 
 > 用 `$lab-plot-style` 把三组实验数据画在同一张图里，用三种颜色区分，保留原始数据点和单位。
 
-技能只规定绘图格式；采样率、标定关系和数据处理方法由各实验单独指定。[技能说明](lab-plot-style/SKILL.md) · [Matplotlib 样式文件](lab-plot-style/assets/lab.mplstyle)
+采样率、标定关系和数据处理方法由各实验单独指定。[技能说明](lab-plot-style/SKILL.md) · [旧版 Matplotlib 样式文件](lab-plot-style/assets/lab.mplstyle)
 
 ## 文献库 MCP
 
