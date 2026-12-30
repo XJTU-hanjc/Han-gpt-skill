@@ -1,11 +1,30 @@
 # Han-gpt-skill
-用于在多台电脑间同步 Codex 个人技能。将所需的技能目录连同其中的 `SKILL.md`、脚本和参考文件一起复制到 `~/.codex/skills/`。
+## 在用技能
+
+仓库保留 8 个在用技能。[归档区](archive/) 单独保存 4 个已停用技能。换电脑时，按需复制下表链接指向的完整目录到 `~/.codex/skills/`，保留其中的脚本、模板与参考资料。同步个人技能时跳过 `archive/`、`docs/` 和 `mcp/`。
 
 | 技能 | 用途 | 上游项目 |
 |---|---|---|
+| [pvca-size-calculate](pvca-size-calculate/) | PVCA 驱动器裁切尺寸，见下方 `pvccalculate` 示例。 | 个人规则 |
+| [pvc-gel-memory](pvc-gel-memory/) | 查阅 PVC gel 驱动器研究背景和已有笔记。 | 个人规则 |
+| [lab-plot-style](lab-plot-style/) | 科研曲线、论文组图、机理示意图及控制框图。 | 个人规则 |
+| [experiment-file-management](experiment-file-management/) | 管理实验批次、原始数据、脚本和结果版本。 | 个人规则 |
+| [literature-search](literature-search/) | 检索论文、核实 DOI 与期刊分区。 | 个人规则 |
 | [agent-reach](agent-reach/) | 只读检索跨平台内容。另需安装 Agent Reach 工具并在各设备上配置登录。 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) |
 | [grilling](grilling/) | 分轮追问，梳理计划中的关键决策和依赖关系。 | [Matt Pocock Skills](https://github.com/mattpocock/skills) |
 | [ponytail](matlab-python-coding-debugging/ponytail/) | 面向 MATLAB 和 Python 科研代码的精简实现与调试。复制链接指向的 `ponytail/` 子目录即可。 | [Ponytail](https://github.com/DietrichGebert/ponytail) |
+
+## PVCA 裁切尺寸计算
+
+在 Codex 中使用 `$pvca-size-calculate` 指定技能。日常提问可以写「pvccalculate，膜尺寸 172 × 48 mm」。
+
+按[默认规则](pvca-size-calculate/SKILL.md)，这组尺寸对应下表，单位均为 mm。
+
+| 部件 | 长 × 宽 | 中心孔直径 |
+|---|---:|---:|
+| PVC gel 膜 | 172 × 48 | Φ1.5 |
+| 阳极 | 170 × 46 | Φ1.8 |
+| 阴极 | 168 × 44 | Φ2.8 |
 
 ## 实验项目文件管理
 
